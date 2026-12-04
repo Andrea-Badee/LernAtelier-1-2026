@@ -140,12 +140,27 @@ besseren Resultaten führt.
       schiedenen Funktionen und die Environment funktioniert.
 - [X] Einige LeetCode Aufgaben lösen, um meine Programmierkenntnisse und mein
       logisches Denken zu verbessern.
-- [ ] Die offenen Aufgaben im Modul 416 weiterbearbeiten und möglichst abschliessen.
+- [ ] Die offenen Aufgaben im Modul 162 weiterbearbeiten und möglichst abschliessen.
 
 
 #### Tagesreflexion
 
 Heute konnte ich leider nicht so viel erledigen, wie ich ursprünglich geplant hatte. Ich konnte zwar ein grundlegendes Tutorial zu Unity abschliessen, jedoch nicht die Einrichtung der gemeinsamen Projektarbeit mit meinen Partnern. Dafür habe ich relativ viel Zeit benötigt, um eine passende Lösung zu finden. Aus diesem Grund konnte ich bei der LeetCode-Aufgabe nur einen Teil bearbeiten und bin auch mit den Aufgaben im Modul 416 nicht weitergekommen. Für die nächsten Arbeitstage möchte ich versuchen, solche technischen Probleme effizienter zu lösen und meine Zeit besser einzuteilen.
+
+### Planung 13.11.2026
+
+- [x] Die letzten Details an den Skripts meines 2D Spiel in Unity umsetzen und jedes angepasste Skript im
+      Play Mode testen, sodass das Spiel innerhalb von 2 Stunden ohne Fehler in der Konsole läuft.
+- [x] An der LeetCode Aufgabe 9 "Palindrome Number" weiterarbeiten und innerhalb von 1 Stunde eine eigene
+      Lösung schreiben, die alle Testfälle auf LeetCode besteht.
+- [x] Das Handlungsziel 1 des Modul 162 innerhalb von 2 Stunden abschliessen und danach mit dem Handlungsziel
+      2 beginnen, indem ich die Aufgabenstellung lese und die erste Teilaufgabe bearbeite.
+- [x] In 1 Stunde die Grundlagen von Rust lernen: Variablen, Datentypen und Funktionen.
+
+#### Tagesreflexion
+
+Heute konnte ich die letzen Details and den Skripts meines Unity Spiel umsetzen und das Spiel anschliessend testen. Danach habe ich an der LeetCode Aufgabe 9 "Palindrome Number" weitergearbeitet und das Handlungsziel 1 des Moduls 162 abgeschlossen. Rust musste ich auf nächste Woche verschieben, weil die Zeit nicht
+mehr gereiicht hat. Für die Zukunft nehme ich mit, dass ich den Zeitaufwand für die einzelnen Aufgaben realistischer einschätzen sollte, damit alle Platz haben.
 
 ## Lernperiode Reflexion
 <!--
