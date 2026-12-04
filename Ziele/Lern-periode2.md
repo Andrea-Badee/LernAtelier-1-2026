@@ -90,7 +90,7 @@ Beispiele:
 -->
 
 - [x] Erste Stunde, die Organisation für heute in der .md fertigstellen.
-- [x] Danach, an den Aufgaben im Modul 413 weiterarbeiten und sie für die
+- [x] Danach, an den Aufgaben im Modul 431 weiterarbeiten und sie für die
       Abgabe nächste Woche vorbereiten.
 - [x] Letzte zwei Stunden mit Programmieren beschäftigen und einige Videos
       anschauen, um mich sehr gut auf die Abschlussprüfung im Modul 319
@@ -105,7 +105,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Der Tag war gut strukturiert, weil ich mir am Anfang Zeit für die Organisation genommen haben. Dadurch wusste ich danach genau, woran ich arbeiten muss, und konnte mich ohne Unterbrechungen auf das Modul 431 konzetrieren. Bei der Vorbereitung auf die Prüfung im Modul 319 habe ich gemerkt, dass mir das Programmieren mehr bringt als nur Videos zu schauen, weil ich so direkt sehe, wo ich noch Lücken haben. Für die nächsten Tage nehme ich mit, die Prüfungsvorbereitung stärker auf praktische Übungen auszurichten.
 
 
 <!--
@@ -155,12 +155,34 @@ Heute konnte ich leider nicht so viel erledigen, wie ich ursprünglich geplant h
       Lösung schreiben, die alle Testfälle auf LeetCode besteht.
 - [x] Das Handlungsziel 1 des Modul 162 innerhalb von 2 Stunden abschliessen und danach mit dem Handlungsziel
       2 beginnen, indem ich die Aufgabenstellung lese und die erste Teilaufgabe bearbeite.
-- [x] In 1 Stunde die Grundlagen von Rust lernen: Variablen, Datentypen und Funktionen.
+- [ ] In 1 Stunde die Grundlagen von Rust lernen: Variablen, Datentypen und Funktionen.
 
 #### Tagesreflexion
 
 Heute konnte ich die letzen Details and den Skripts meines Unity Spiel umsetzen und das Spiel anschliessend testen. Danach habe ich an der LeetCode Aufgabe 9 "Palindrome Number" weitergearbeitet und das Handlungsziel 1 des Moduls 162 abgeschlossen. Rust musste ich auf nächste Woche verschieben, weil die Zeit nicht
 mehr gereiicht hat. Für die Zukunft nehme ich mit, dass ich den Zeitaufwand für die einzelnen Aufgaben realistischer einschätzen sollte, damit alle Platz haben.
+
+### Planung 27.11.2026
+
+- [x] Die letzten sichtbaren Details und das Skript zum Abschliessen eines Levels in meinem 2D Unity Spiel heute fertigstellen, damit das Projekt für die Präsentation am 2. Dezember beret ist.
+- [ ] Das Program des Handlungsziels 2 des Moduls 162 heute vollständig abschliessen. 
+- [x] Die Grundlagen von Rust lernen, die ich letztes Mal verschieben musste.
+
+#### Tagesreflexion
+
+Heute konnte ich die letzten Arbreiten an meinem 2D Unity Spiel abschliessen, damit ist das Projekt für die Präsentation bereit. Danach habe ich mit dem Handlungsziel 2 des Moduls 162 begonnen und bin etwa bis zur Hälfte gekommen. Zusätzlich habe ich einige Tutorials zu Rust angeschaut, dabei die Grundlagen kennengelernt und mich in der Rust-Umgebung orietiert.
+Für die nächste Planung nehme ich mit, den Rest des Handlungsziels 2 als erstes Ziel einzuplanen.
+
+### Planung 04.12.2026
+
+- [x] Die Grundlagen von Rust in 20 Minuten kurz repetieren.
+- [x] Danach 15 Minuten lang auf LeetCode mit Rust arbeiten, um mich an die Programmierungssprach zu gewähnen.
+- [x] Im Modul 162 heute das Handlungsziel 2 abschliessen und mit dem Handlungsziel 3 beginnen, wenn möglich bis zur Hälfte.
+- [x] Die verpassten Planungen der ILA Stunden heute vollständig nachholen.
+
+#### Tagesreflexion
+
+Heute konnte ich alle Ziele erreichen. Zuerst habe ich die Grundlagen von Rust kurz repetiert und mich danach auf LeetCode etwas an die Programmierungssprache gewöhnt. Im Modul 162 habe ich das Handlungsziel 2 abgeschlossen und mit dem Handlungsziel 3 begonnen. Zum Schluss habe ich die verpassten Planungen der ILA Stunden nachgeholt, damit bin ich wieder auf dem aktuellen Stand. Für die Zukunft nehme ich mit, dass kurze Blöcke mit fester Zeit gut funktionieren, um neue Themen wie Rust Schritt für Schritt anzugehen.
 
 ## Lernperiode Reflexion
 <!--
